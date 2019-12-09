@@ -1,6 +1,6 @@
 _Welcome to the links page which contains all the links who could be useful during the completion of this project_
 
-_Links will be classed in fonction of their usability in the to do list _
+_Links will be classed in function of their usability in the to do list_
 
 # armbian install on Espressobin
 
