@@ -1,0 +1,32 @@
+_Welcome to the links page which contains all the links who could be useful during the completion of this project_
+
+_Links will be classed in fonction of their usability in the to do list _
+
+# armbian install on Espressobin
+
+* nothing for the moment 
+
+# IPv6 private network configuration 
+
+* https://www.jumpingbean.co.za/blogs/mark/set-up-ipv6-lan-with-linux
+
+# Nodes configuration using Ansible 
+
+* https://github.com/ceph/ceph-ansible  //Ansible playbooks for Ceph
+* https://github.com/itwars/k3s-ansible //Build a Kubernetes cluster using k3s Ansible
+* https://www.it-wars.com/posts/cloud-native/kubernetes-avec-k3s-pour-sauver-la-planete/ //(in French)
+* https://kubernetes.io/blog/2019/03/15/kubernetes-setup-using-ansible-and-vagrant/
+* https://blog.zwindler.fr/2019/03/21/deployer-en-5-minutes-un-cluster-kubernetes-sur-arm-avec-k3s-et-ansible/
+
+# Configuration of Ceph and k3s to work in cluster
+
+* https://blog.victor-hery.com/2019/01/peertube-k8s-ceph.html?fbclid=IwAR3s503OHRZ1tyTbpIbTjNms3tLEwISIfYMw_6MThmu4VyNDtaxAq5QBD90 //Most of the project ideas are here 
+
+# Installation of a service like Nextcloud 
+
+* https://www.youtube.com/watch?v=USS3DZn2te8 //Deploying Nextcloud in Kubernetes  
+
+
+## Bonus 
+
+Using Rook : https://blog.thoughtsandbeers.com/2018/02/27/Install-Ceph-on-ARM64-SBCs-using-Rook/
