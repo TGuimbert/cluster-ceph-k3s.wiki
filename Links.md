@@ -9,6 +9,7 @@ _Links will be classed in function of their usability in the to do list_
 # IPv6 private network configuration 
 
 * https://www.jumpingbean.co.za/blogs/mark/set-up-ipv6-lan-with-linux
+* https://www.freedesktop.org/software/systemd/man/systemd.network.html
 
 # Nodes configuration using Ansible 
 
