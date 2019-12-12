@@ -1,6 +1,6 @@
 This the description of the different steps to install and configure the Expressobin nodes.
 
-# Installation of the armbian image
+# Installation of the armbian image
 
 Armbian's Expressobin page : [https://www.armbian.com/espressobin/](https://www.armbian.com/espressobin/)  
 Flash the Armbian Bionic iso file on the microSD card with BalenaEtcher.  
@@ -13,7 +13,12 @@ On the first boot, :
 * Change the DHCP option in `/etc/systemd/network/10-br0.network` to `ipv6`.
 * Reboot.
 
-All this can be done with the following commands :
+All this can be done with the following commands where [MAC ADDRESS] is the chosen MAC address for the node:
 
-`mkimage -C none -A arm -T script -d /boot/boot.cmd /boot/boot.scr`
+```
+sed -i 's/setenv ethaddr "F0:AD:4E:03:64:7F"/setenv ethaddr "[MAC ADDRESS]"/' /boot/boot.cmd
+mkimage -C none -A arm -T script -d /boot/boot.cmd /boot/boot.scr
+sed -i 's/DHCP=ipv4/DHCP=ipv6/' /etc/systemd/network/10-br0.network
+reboot
+```
 
