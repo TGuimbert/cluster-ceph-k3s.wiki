@@ -15,6 +15,8 @@ On the first boot, :
 
 All this can be done with the following commands where [MAC ADDRESS] is the chosen MAC address for the node:
 
+TO BE TESTED
+
 ```
 sed -i 's/setenv ethaddr "F0:AD:4E:03:64:7F"/setenv ethaddr "[MAC ADDRESS]"/' /boot/boot.cmd
 mkimage -C none -A arm -T script -d /boot/boot.cmd /boot/boot.scr
