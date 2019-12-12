@@ -15,3 +15,5 @@ On the first boot, :
 
 All this can be done with the following commands :
 
+`mkimage -C none -A arm -T script -d /boot/boot.cmd /boot/boot.scr`
+
