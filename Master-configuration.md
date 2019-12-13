@@ -1,6 +1,6 @@
+* Configure IPv4 and IPv6 interfaces 
 * Configure radv 
 * Configure DHCPv6
-* Configure totd
 * Configure NAT64
 * Configure DNS64
 
