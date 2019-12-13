@@ -1,0 +1,6 @@
+* MAC collision (hwaddress in interfaces)
+* MAC collision during boot (change in /boot/boot.cmd and compilation)
+* Internet access (no university network in the lab and unable to share connections with computers)
+* Unable to update repositories (wrong time, no timezone and unable to get ntp working)
+* Radvd configuration (difference between DHCPv6 stateless and statefull)
+* Tayga configuration
