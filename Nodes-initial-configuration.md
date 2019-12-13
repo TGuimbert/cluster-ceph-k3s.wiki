@@ -7,6 +7,7 @@ Flash the Armbian Bionic iso file on the microSD card with BalenaEtcher.
 Flash the u-boot update on the board if needed as explained on the above page.  
 On the first boot, :
 
+* Connect with a micro-usb cable as a serial connection (speed 115200) 
 * Change the root password.
 * Change the MAC address written in `/boot/boot.cmd` to an unique other one (we used the address on the board's label).
 * Launch the command commented at the end of this file to regenerate the `/boot/boot.scr`.
