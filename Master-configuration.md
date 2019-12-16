@@ -8,13 +8,14 @@
 
 1. Flash the armbian iso on the micro SD card using BalenaEtcher.
 2. Boot the Expressobin with the micro SD card.
-3. Update the configuration to change the MAC address
-4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/networkd/` files.
-5. Configure the wan interface to use a static IPv4
-6. Change the date and time manually with the command `date`
+3. Update the configuration to change the MAC address (see the configuration of the nodes).
+4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/network/` files, configure the wan interface to use a static IPv4 and configure the lan0 interface to use a static IPv6 address.
+  * Delete the `Bridge` line in the `/etc/systemd/network/10-*.network` files.
+  * Add `auto wan inet dhcp` at the end of the `/etc/network/interfaces` file.
+6. Disable the NTP synchronization with the command `timedatectl set-ntp false` then change the date and time manually with the command `date`
 7. Update and upgrade
-8. Configure the lan0 interface with a static IPv6
-9. 
+8. Install `ntpdate radv`
+9. Create the systemd service master-setup that add the DNS servers to the `/etc/resolv.conf` and launch an `ntpdate`.
 
 
 
