@@ -4,6 +4,20 @@
 * Configure NAT64
 * Configure DNS64
 
+# Device installation
+
+1. Flash the armbian iso on the micro SD card using BalenaEtcher.
+2. Boot the Expressobin with the micro SD card.
+3. Update the configuration to change the MAC address
+4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/networkd/` files.
+5. Configure the wan interface to use a static IPv4
+6. Change the date and time manually with the command `date`
+7. Update and upgrade
+8. Configure the lan0 interface with a static IPv6
+9. 
+
+
+
 # Ansible steps
 
 * Playbook that use the root account to configure a new user : `ansible`
