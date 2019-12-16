@@ -30,4 +30,5 @@ _Links will be classed in function of their usability in the to do list_
 
 ## Bonus 
 
-Using Rook : https://blog.thoughtsandbeers.com/2018/02/27/Install-Ceph-on-ARM64-SBCs-using-Rook/
+* Using Rook : https://blog.thoughtsandbeers.com/2018/02/27/Install-Ceph-on-ARM64-SBCs-using-Rook/
+* Creating a systemd service : https://linuxconfig.org/how-to-automatically-execute-shell-script-at-startup-boot-on-systemd-linux
