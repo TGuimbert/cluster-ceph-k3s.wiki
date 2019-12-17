@@ -14,8 +14,15 @@
   * Add `auto wan inet dhcp` at the end of the `/etc/network/interfaces` file.
 6. Disable the NTP synchronization with the command `timedatectl set-ntp false` then change the date and time manually with the command `date`
 7. Update and upgrade
-8. Install `ntpdate radv`
+8. Install `ntpdate radv isc-dhcpserver`
 9. Create the systemd service master-setup that add the DNS servers to the `/etc/resolv.conf` and launch an `ntpdate`.
+10. Configure `/etc/radvd.conf`.
+11. Enable and start `radvd`
+12. Configure `/etc/dhcp/dhcpd6.conf`
+13. Disable and stop `isc-dhcp-server` 
+14. Enable and start `isc-dhcp-server6`
+
+
 
 
 
