@@ -28,7 +28,8 @@ This playbook will :
 1. Connect on master as ansible user 
 2. Clone this git
 3. Create an inventory which contains all the nodes.  
-3. Run the `first-setup.yml` playbook 
+4. Use `ssh-keygen` to generate ssh key for ansible user. 
+5. Run the `first-setup.yml` playbook 
 `ansible-playbook -i inventory.ini first-setup.yml --ask-pass` 
 
 
