@@ -14,6 +14,7 @@ sudo apt install ansible
 
 Use the following commands : 
 `useradd -m -s /bin/bash -g sudo ansible`
+
 `passwd ansible` and type password. 
 
 # Create the first playbook
@@ -28,7 +29,7 @@ This playbook will :
 2. Clone this git
 3. Create an inventory which contains all the nodes.  
 3. Run the `first-setup.yml` playbook 
-`ansible playbook -i inventory.ini first-setup.yml --ask-pass 
+`ansible playbook -i inventory.ini first-setup.yml --ask-pass` 
 
 
  
