@@ -25,6 +25,8 @@
 15. Enable and start `bind9`
 16. Configure tayga with `/etc/tayga.conf` and enable _proxy_arp_ and _IPv4/IPv6 forwarding_ in `/etc/sysctl.conf`
 17. Configure `/etc/default/tayga` then enable start and enable tayga service. 
+18. Install Ansible using the installation guide of Ubuntu on the Ansible documentation.
+
 
 
 
