@@ -25,3 +25,12 @@ sed -i 's/DHCP=ipv4/DHCP=ipv6/' /etc/systemd/network/10-br0.network
 reboot
 ```
 
+# What Ansible will do
+
+* Configure chrony
+* Configure `ansible` user
+* Update & upgrade 
+* Configure ssh server
+* Configure network
+* Install & configure k3s and ceph
+
