@@ -1,5 +1,9 @@
 This the description of the different steps to install and configure the Expressobin nodes.
 
+On the first boot, :
+
+* Connect with a micro-usb cable as a serial connection (speed 115200) 
+
 # Installation of the armbian image
 
 Armbian's Expressobin page : [https://www.armbian.com/espressobin/](https://www.armbian.com/espressobin/)  
@@ -29,9 +33,7 @@ saveenv
 # Including this line to make sure saveenv is executed.
 ```
 
-On the first boot, :
 
-* Connect with a micro-usb cable as a serial connection (speed 115200) 
 * Change the root password.
 * Change the MAC address written in `/boot/boot.cmd` to an unique other one (we used the address on the board's label).
 * Launch the command commented at the end of this file to regenerate the `/boot/boot.scr`.
