@@ -47,7 +47,13 @@ TO BE TESTED
 ```
 sed -i 's/setenv ethaddr "F0:AD:4E:03:64:7F"/setenv ethaddr "[MAC ADDRESS]"/' /boot/boot.cmd
 mkimage -C none -A arm -T script -d /boot/boot.cmd /boot/boot.scr
-sed -i 's/DHCP=ipv4/DHCP=ipv6/' /etc/systemd/network/10-br0.network
+sed -i 's/Bridge=br0//' /etc/systemd/network/10-lan0.network
+sed -i 's/Bridge=br0//' /etc/systemd/network/10-lan1.network
+sed -i 's/Bridge=br0//' /etc/systemd/network/10-wan.network
+rm /etc/systemd/network/10-br0.network
+rm /etc/systemd/network/10-br0.netdev
+echo -e "auto lan0\niface lan0 inet6 dhcp" >> /etc/network/interfaces
+systemctl disable systemd-networkd-wait-online.service 
 reboot
 ```
 
