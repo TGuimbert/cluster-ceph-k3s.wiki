@@ -31,6 +31,7 @@ This playbook will :
 4. Use `ssh-keygen` to generate ssh key for ansible user. 
 5. Run the `first-setup.yml` playbook 
 `ansible-playbook -i inventory.ini first-setup.yml --user root --ask-pass` 
-
+/!\ Sometimes ansible is tricky and won't succeed to connect as root, so you may need to launch a ping command before to enable the ssh connection. Use this command for example :
+`ansible -i cluster-ceph-k3s/inventory.ini nodes --user root --ask-pass -m ping`
 
  
