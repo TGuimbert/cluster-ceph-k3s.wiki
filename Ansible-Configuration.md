@@ -30,7 +30,7 @@ This playbook will :
 3. Create an inventory which contains all the nodes.  
 4. Use `ssh-keygen` to generate ssh key for ansible user. 
 5. Run the `first-setup.yml` playbook 
-`ansible-playbook -i inventory.ini first-setup.yml --ask-pass` 
+`ansible-playbook -i inventory.ini first-setup.yml --user root --ask-pass` 
 
 
  
