@@ -5,3 +5,4 @@
   * Unable to use NTP (manual change to update the packages)
 * Radvd configuration (difference between DHCPv6 stateless and statefull)
 * Tayga configuration
+* Sometimes Vim has corrupted informations in his logs files to reset it use : `rm -f ~/.viminfo`
