@@ -19,6 +19,7 @@ _Links will be classed in function of their usability in the to do list_
 * https://kubernetes.io/blog/2019/03/15/kubernetes-setup-using-ansible-and-vagrant/
 * https://blog.zwindler.fr/2019/03/21/deployer-en-5-minutes-un-cluster-kubernetes-sur-arm-avec-k3s-et-ansible/
 * https://stackoverflow.com/questions/37140846/how-to-convert-ipv6-link-local-address-to-mac-address-in-python
+* https://ceph.io/geen-categorie/ceph-filesystem-cephfs-step-by-step-configuration/
 
 # Configuration of Ceph and k3s to work in cluster
 
