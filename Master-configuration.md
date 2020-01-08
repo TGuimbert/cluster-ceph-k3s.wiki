@@ -36,7 +36,17 @@
   * Connect with the root account
   * Add user `ansible` with home directory and included in the group `sudo`
   * Set the password for the user `ansible`
-* Use ssh-copy-id to enable public key authentication
+`useradd ansible -g sudo -m -s /bin/bash`
+`passwd ansible`
+
+* Use ssh-keygen to create ssh public and private key
+
+* Install pip3 with `sudo apt install python3-pip`
+
+* Install a python module to read Dhcp leases : 
+`pip3 install setuptools`
+`pip3 install isc_dhcp_leases`
+
 * Playbook that use the `ansible` account:
   * Disable root and password authentication on ssh (sshd_config)
   * Update and upgrade apt
