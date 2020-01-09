@@ -15,21 +15,22 @@ sudo apt install ansible
 Use the following commands : 
 `useradd -m -s /bin/bash -g sudo ansible`
 
-`passwd ansible` and type password. 
+`passwd ansible` and type password by default we used `ansible` as fist-setup script will push this password on the nodes. 
 
 # Create the first playbook
 This playbook will : 
 - add an ansible user on nodes 
 - activate ssh connection (key logging)
 - disable other ssh connections (root & password)
-- (Configure network) 
+- Configure cluster network 
 - apt update & upgrade
 
 1. Connect on master as ansible user 
 2. Clone this git
-3. Create an inventory which contains all the nodes.  
-4. Use `ssh-keygen` to generate ssh key for ansible user. 
-5. Run the `first-setup.yml` playbook 
+3. Install pip3 via apt and install python3 isc-dchp-leases module via pip3 install 
+4. Execute the dynamic-inventory.py to create an inventory which contains all the nodes.  
+5. Use `ssh-keygen` to generate ssh key for ansible user. 
+6. Run the `first-setup.yml` playbook 
 `ansible-playbook -i inventory.ini first-setup.yml --user root --ask-pass` 
 /!\ Sometimes ansible is tricky and won't succeed to connect as root, so you may need to launch a ping command before to enable the ssh connection. Use this command for example :
 `ansible -i inventory.ini all --user root --ask-pass -m ping`
