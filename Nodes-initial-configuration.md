@@ -37,12 +37,10 @@ saveenv
 * Change the root password.
 * Change the MAC address written in `/boot/boot.cmd` to an unique other one (we used the address on the board's label).
 * Launch the command commented at the end of this file to regenerate the `/boot/boot.scr`.
-* Change the DHCP option in `/etc/systemd/network/10-br0.network` to `ipv6`.
+* Change the network configuration to use `ipv6`.
 * Reboot.
 
 All this can be done with the following commands where [MAC ADDRESS] is the chosen MAC address for the node:
-
-TO BE TESTED
 
 ```
 sed -i 's/setenv ethaddr "F0:AD:4E:03:64:7F"/setenv ethaddr "[MAC ADDRESS]"/' /boot/boot.cmd
