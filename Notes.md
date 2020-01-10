@@ -3,9 +3,8 @@ Various notes
 * Install armbian on microSD
 * Update u-boot version (EXPRESSObin's armbian page)
 * Connect to the board through the COM link (micro usb cable)
-* Share internet over usb with android phone
 * Set the DNS config for the school's servers
-* Change the time of the board (with ntp)
+* Change the time of the board (with ntp) (see the new configuration method in Master config) 
 * Update and upgrade
 * Generate an ULA network :
 
