@@ -31,6 +31,11 @@ This playbook will :
 1. Connect on master as ansible user 
 2. Clone this git
 3. Install pip3 via apt and install python3 isc-dchp-leases module via pip3 install 
+* Install pip3 with `sudo apt install python3-pip`
+
+* Install a python module to read Dhcp leases : 
+`pip3 install setuptools`
+`pip3 install isc_dhcp_leases`
 4. Execute the dynamic-inventory.py to create an inventory which contains all the nodes.  
 5. Use `ssh-keygen` to generate ssh key for ansible user. 
 6. Run the `first-setup.yml` playbook 
