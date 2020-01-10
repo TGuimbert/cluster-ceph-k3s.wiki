@@ -20,7 +20,7 @@ Use the following commands :
 Add `ansible` to the sudoers using visudo, at the end of the document add 
 `ansible ALL=(ALL) NOPASSWD: ALL`
 
-# Create the first playbook
+# Using the first-setup.yml playbook
 This playbook will : 
 - add an ansible user on nodes 
 - activate ssh connection (key logging)
