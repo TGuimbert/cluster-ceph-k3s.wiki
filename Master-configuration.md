@@ -13,7 +13,9 @@
 4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/network/` files, configure the wan interface to use a IPv4 address provided by DHCP and configure the lan0 interface to use a static IPv6 address.
   * Delete the `Bridge` line in the `/etc/systemd/network/10-*.network` files.
   * Add `auto wan inet dhcp` at the end of the `/etc/network/interfaces` file.
-6. Add a time server in `/etc/chrony/chrony.conf` (`server ns1.enic.fr offline`) then enable and restart `chrony`service and enable the NTP synchronization with the command `timedatectl set-ntp true`
+6. Add a time server in `/etc/chrony/chrony.conf` (`server ns1.enic.fr offline`) then enable and restart `chrony`service and enable the NTP synchronization with the command `timedatectl set-ntp true` 
+or
+Add ntp server in `/etc/systemd/timesyncd.conf` (in our case 'NTP=ns1.enic.fr') and restart systemd-timesyncd (`systemctl restart systemd-timesyncd`)
 7. Update and upgrade
 8. Install `radv isc-dhcpserver bind9 tayga`
 9. Configure `/etc/radvd.conf`.
