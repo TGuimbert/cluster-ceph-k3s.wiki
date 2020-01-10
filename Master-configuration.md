@@ -18,6 +18,9 @@ or
 Add ntp server in `/etc/systemd/timesyncd.conf` (in our case 'NTP=ns1.enic.fr') and restart systemd-timesyncd (`systemctl restart systemd-timesyncd`)
 7. Update and upgrade
 8. Install `radv isc-dhcpserver bind9 tayga`
+
+_Find all the conf files in the git folder /confs_
+
 9. Configure `/etc/radvd.conf`.
 10. Enable and start `radvd`
 11. Configure `/etc/dhcp/dhcpd6.conf`
