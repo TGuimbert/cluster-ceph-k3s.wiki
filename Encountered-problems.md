@@ -6,4 +6,4 @@
 * Radvd configuration (difference between DHCPv6 stateless and statefull)
 * Tayga configuration
 * Sometimes Vim has corrupted informations in his logs files to reset it use : `rm -f ~/.viminfo`
-* /!\ If you start all the workers nodes at the same time and they are powered by the same electrical outlet the master node could suffer low voltage and have SD card issue or Network issue
+* /!\ If you start all the workers nodes at the same time and they are powered by the same electrical outlet as the master node could suffer low voltage and have SD card issue or Network issue
