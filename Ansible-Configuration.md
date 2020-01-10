@@ -15,7 +15,10 @@ sudo apt install ansible
 Use the following commands : 
 `useradd -m -s /bin/bash -g sudo ansible`
 
-`passwd ansible` and type password by default we used `ansible` as fist-setup script will push this password on the nodes. 
+`passwd ansible` and type password by default we used `ansible` as first-setup script will push this password on the nodes. 
+
+Add `ansible` to the sudoers using visudo, at the end of the document add 
+`ansible ALL=(ALL) NOPASSWD: ALL`
 
 # Create the first playbook
 This playbook will : 
