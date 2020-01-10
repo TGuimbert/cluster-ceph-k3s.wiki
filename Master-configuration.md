@@ -10,7 +10,7 @@
 1. Flash the armbian iso on the micro SD card using BalenaEtcher.
 2. Boot the Expressobin with the micro SD card.
 3. Update the configuration to change the MAC address (see the configuration of the nodes).
-4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/network/` files, configure the wan interface to use a static IPv4 and configure the lan0 interface to use a static IPv6 address.
+4. Remove the Ethernet ports from the bridge br0 in the `/etc/systemd/network/` files, configure the wan interface to use a IPv4 address provided by DHCP and configure the lan0 interface to use a static IPv6 address.
   * Delete the `Bridge` line in the `/etc/systemd/network/10-*.network` files.
   * Add `auto wan inet dhcp` at the end of the `/etc/network/interfaces` file.
 6. Add a time server in `/etc/chrony/chrony.conf` (`server ns1.enic.fr offline`) then enable and restart `chrony`service and enable the NTP synchronization with the command `timedatectl set-ntp true`
