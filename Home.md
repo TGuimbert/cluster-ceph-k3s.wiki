@@ -9,3 +9,5 @@ We decided to make a master-slave architecture, where we would choose a board to
 Then we needed to do the basic configuration on the cards as they needed a little setup to be connected to the network and to update them.
 
 We installed Ansible on the master. This board would configure the slaves to be used as a cluster of Ceph and k3s. This master would also be the central node of the clusters. 
+
+Please note that all the configurations that we did is made to work on our equipment. We do not expect it to work in any other environment without some changes. 
