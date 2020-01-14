@@ -8,7 +8,7 @@
 
 [Ceph Ansible Configuration](https://github.com/TGuimbert/cluster-ceph-k3s/wiki/Ceph-Ansible-Configuration)
 
-[k3s Configuration](in progress)
+[k3s Configuration](https://github.com/TGuimbert/cluster-ceph-k3s/wiki/k3s-Ansible-configuration)
 
 [Encountered problems](https://github.com/TGuimbert/cluster-ceph-k3s/wiki/Encountered-problems)
 
