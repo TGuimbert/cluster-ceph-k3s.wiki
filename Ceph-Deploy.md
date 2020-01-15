@@ -7,5 +7,12 @@ pip install ceph-deploy
 
 * ceph-deploy new localhost
 * ceph-deploy install localhost node1 node2 node3 node4
-* ceph-deploy new localhost
+* ceph-deploy new master 
 * ceph-deploy mon create-initial
+* ceph-deploy admin master 
+* ceph-deploy mgr create master
+
+*make file system
+
+* osd create 
+
