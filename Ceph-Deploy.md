@@ -12,7 +12,9 @@ pip install ceph-deploy
 * ceph-deploy admin master 
 * ceph-deploy mgr create master
 
-*make file system
+install lvm2 via apt 
 
-* osd create 
+* ceph-deploy disk zap node1 /dev/sda  
+
+* ceph-deploy osd create --data /dev/sda node1  
 
