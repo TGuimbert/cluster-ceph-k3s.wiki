@@ -1,3 +1,5 @@
+This page is sill in construction follow the guide on https://docs.ceph.com/docs/master/start/quick-ceph-deploy/
+
 pip install ceph-deploy
 
 * run ceph-deploy purge (follow old pst) 
